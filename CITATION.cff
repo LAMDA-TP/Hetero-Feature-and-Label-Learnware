@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this implementation, please cite the accompanying paper."
+title: "Handling Learnwares From Heterogeneous Feature and Label Spaces With Explicit Label Exploitation"
+type: software
+version: 0.1.0
+authors:
+  - family-names: Tan
+    given-names: Peng
+  - family-names: Tan
+    given-names: Zhi-Hao
+  - family-names: Liu
+    given-names: Hai-Tian
+  - family-names: Zhou
+    given-names: Zhi-Hua
+preferred-citation:
+  type: article
+  title: "Handling Learnwares From Heterogeneous Feature and Label Spaces With Explicit Label Exploitation"
+  authors:
+    - family-names: Tan
+      given-names: Peng
+    - family-names: Tan
+      given-names: Zhi-Hao
+    - family-names: Liu
+      given-names: Hai-Tian
+    - family-names: Zhou
+      given-names: Zhi-Hua
+  journal: "IEEE Transactions on Pattern Analysis and Machine Intelligence"
+  year: 2026
+  doi: "10.1109/TPAMI.2026.3723272"

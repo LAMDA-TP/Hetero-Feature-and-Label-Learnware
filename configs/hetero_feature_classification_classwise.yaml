@@ -1,0 +1,44 @@
+data:
+  root: ../data/tabzilla
+  datasets:
+  - openml__credit-g__31
+  - openml__semeion__9964
+  - openml__mfeat-karhunen__16
+  - openml__splice__45
+  - openml__gina_agnostic__3891
+  - openml__Bioresponse__9910
+  - openml__sylvine__168912
+  - openml__christine__168908
+  - openml__first-order-theorem-proving__9985
+  - openml__satimage__2074
+  - openml__fabert__168910
+  - openml__GesturePhaseSegmentationProcessed__14969
+  - openml__robert__168332
+  - openml__artificial-characters__14964
+  - openml__eye_movements__3897
+  - openml__nursery__9892
+  - openml__eeg-eye-state__14951
+  - openml__magic__146206
+  - openml__riccardo__168338
+  - openml__guillermo__168337
+  - openml__nomao__9977
+  - openml__Click_prediction_small__190408
+  - openml__volkert__168331
+task:
+  scenario: feature
+  type: classification
+learnware:
+  specification: cls
+market:
+  epochs: 300
+  loss_weights:
+    weight_cont: 100.0
+    weight_cont_supervised: 0.0
+    weight_rec: 1.0
+    weight_supervised: 1.0
+experiment:
+  name: hetero_feature_classification_classwise
+  seed: 0
+  repeats: 5
+  device: cpu
+  output_dir: ../outputs

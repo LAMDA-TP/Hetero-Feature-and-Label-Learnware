@@ -1,0 +1,48 @@
+data:
+  root: ../data/tabzilla
+task:
+  scenario: feature_label
+  type: classification
+  learnware_classes: null
+  labeled_samples: 50
+learnware:
+  specification: cls
+market:
+  epochs: 200
+  loss_weights:
+    weight_cont: 1.0
+    weight_cont_supervised: 0.1
+    weight_rec: 1.0
+    weight_supervised: 1.0
+experiment:
+  name: hetero_feature_label_learnware_all_classes
+  output_dir: ../outputs
+  seed: 0
+  repeats: 3
+user_tasks:
+- user_classes: 2
+  datasets:
+  - openml__dna__167140
+  - openml__splice__45
+  - openml__first-order-theorem-proving__9985
+  - openml__fabert__168910
+  - openml__GesturePhaseSegmentationProcessed__14969
+  - openml__eye_movements__3897
+  - openml__jungle_chess_2pcs_raw_endgame_complete__167119
+- user_classes: 3
+  datasets:
+  - openml__first-order-theorem-proving__9985
+  - openml__fabert__168910
+  - openml__GesturePhaseSegmentationProcessed__14969
+- user_classes: 4
+  datasets:
+  - openml__first-order-theorem-proving__9985
+  - openml__fabert__168910
+  - openml__GesturePhaseSegmentationProcessed__14969
+- user_classes: 5
+  datasets:
+  - openml__first-order-theorem-proving__9985
+  - openml__fabert__168910
+- user_classes: 6
+  datasets:
+  - openml__fabert__168910

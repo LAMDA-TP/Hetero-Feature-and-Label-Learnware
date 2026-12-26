@@ -1,0 +1,28 @@
+data:
+  root: ../data/tabzilla
+  datasets:
+  - openml__pbc__4850
+  - openml__colleges__359942
+  - openml__cpu_small__4883
+  - openml__kin8nm__2280
+  - openml__dataset_sales__190418
+  - openml__california__361089
+  - openml__aloi__12732
+task:
+  scenario: feature
+  type: regression
+learnware:
+  specification: unify
+market:
+  epochs: 300
+  loss_weights:
+    weight_cont: 100.0
+    weight_cont_supervised: 0.0
+    weight_rec: 1.0
+    weight_supervised: 1.0
+experiment:
+  name: hetero_feature_regression_unified
+  seed: 0
+  repeats: 5
+  device: cpu
+  output_dir: ../outputs
